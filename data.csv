@@ -1,0 +1,1001 @@
+productId,category,priceBracket,profitabilityScore,trendThisMonth,demographic,unitsSold
+P5558CD97,automotive,20-35,1,-1,men,4392
+PB1C6A835,lawn and garden,35-50,3,-1,men,3819
+PD146C375,grocery,200+,3,0,children,2630
+P850A070A,office,50-100,-1,-1,women,973
+P5C6C076F,sporting goods,0-5,3,0,men,4792
+PE7AF8624,grocery,10-20,3,1,men,9884
+P1336176D,automotive,10-20,0,-1,everyone,7549
+P848080AA,toys and games,5-10,3,-1,teen,4324
+P3BDB297C,arts & crafts,10-20,3,1,men,4277
+P4DE6AF26,lawn and garden,0-5,0,-1,men,9688
+PB4D05EDC,office,100-200,3,0,everyone,7058
+P7ECF79BD,home goods,0-5,3,0,everyone,3473
+PA8232774,automotive,100-200,3,-1,men,6905
+PB94C5CC0,home goods,5-10,3,-1,women,8551
+P9A1C8BD6,grocery,0-5,1,-1,children,1670
+PA614CA72,sporting goods,35-50,3,0,everyone,897
+PCBB2EA33,arts & crafts,100-200,2,-1,everyone,5120
+P5951C135,sporting goods,200+,1,0,everyone,1537
+P26426172,arts & crafts,20-35,1,1,women,1066
+P8D978CB6,grocery,200+,0,-1,women,2151
+PDFCDED82,home goods,100-200,3,-1,teen,935
+P1594978A,home goods,100-200,1,0,women,8113
+PCD4F2273,sporting goods,20-35,0,0,men,8818
+P61A28EA2,grocery,5-10,0,0,everyone,8748
+PB5F52F9E,home goods,0-5,1,0,women,6563
+PB4FAE1F5,grocery,0-5,1,0,men,1139
+P742EAE0A,automotive,0-5,2,1,everyone,2647
+PAC899AF9,lawn and garden,20-35,-1,1,everyone,5424
+PF27471CF,clothing,5-10,2,1,women,2971
+PA5488745,lawn and garden,20-35,2,-1,children,3314
+PB9B2A783,lawn and garden,50-100,0,1,everyone,3262
+P015FEE58,clothing,200+,3,0,teen,5396
+PDE431801,lawn and garden,50-100,1,-1,men,845
+PE9D55D62,automotive,5-10,2,1,men,4707
+P667D787F,lawn and garden,200+,1,-1,everyone,8306
+P7F2F4BA2,home goods,100-200,1,0,women,3022
+PF1DDAAD1,grocery,50-100,0,0,children,6108
+P724A5ADC,grocery,100-200,0,1,children,6131
+P2A56D341,arts & crafts,0-5,1,1,teen,3774
+P7AE1959C,office,100-200,3,1,men,2931
+P4562C4BA,toys and games,100-200,3,0,teen,3141
+P9FA259E7,automotive,10-20,1,0,men,4462
+PA980CA3E,automotive,100-200,0,0,everyone,7146
+P4B53E006,grocery,100-200,2,0,children,2352
+P37A32128,arts & crafts,5-10,3,-1,children,4210
+P2FFD8C5B,grocery,10-20,-1,0,women,4846
+P29C4F5CB,automotive,100-200,0,0,everyone,619
+P300D1264,grocery,50-100,1,-1,children,5384
+PACE18B95,lawn and garden,20-35,2,-1,men,8283
+PA15C91CA,sporting goods,50-100,0,-1,men,5232
+P54E7062A,toys and games,100-200,3,0,teen,8420
+PA7D9571E,toys and games,0-5,3,1,teen,9890
+PDAE9218B,sporting goods,35-50,-1,0,men,5848
+P8E1C8F8B,lawn and garden,10-20,3,0,men,2469
+P7EFB61AA,grocery,20-35,1,-1,everyone,6695
+P8BA9EA49,toys and games,50-100,2,0,everyone,448
+P4E6EC84A,arts & crafts,5-10,3,-1,children,4314
+P7704A6A6,home goods,50-100,2,-1,everyone,8826
+P7CDA1974,arts & crafts,50-100,0,-1,children,2945
+PAE7CE9BD,toys and games,5-10,3,0,everyone,706
+P24F8E89F,sporting goods,10-20,0,-1,men,9833
+P17986990,toys and games,10-20,2,1,children,12
+P5D89E217,arts & crafts,35-50,3,-1,children,3385
+PAE0FE006,grocery,5-10,0,-1,everyone,5998
+PEF7EB609,arts & crafts,10-20,1,1,everyone,2099
+PC390A565,toys and games,35-50,1,1,children,4823
+PFACCD5C8,lawn and garden,0-5,1,-1,everyone,1204
+P1F181A9C,office,35-50,0,0,women,219
+P21C32187,office,10-20,0,1,everyone,4841
+P75D10B8E,sporting goods,20-35,1,-1,teen,6362
+P40483AA5,home goods,35-50,2,1,women,894
+PA9E2FACD,automotive,20-35,0,0,everyone,6787
+P072C237D,clothing,10-20,0,-1,children,2491
+P3FD47878,home goods,200+,1,0,everyone,494
+PAE52E0F8,grocery,10-20,1,-1,everyone,125
+P322357AA,home goods,100-200,1,1,women,951
+PEFBA7C5F,toys and games,10-20,3,0,children,8031
+P7B7F730C,home goods,10-20,0,1,everyone,7528
+P035500FC,sporting goods,5-10,0,-1,men,471
+P56B15D8E,home goods,20-35,1,-1,women,9220
+P727741D2,arts & crafts,100-200,0,0,children,8629
+P14A6753E,grocery,35-50,1,1,everyone,2321
+P041E6B83,lawn and garden,50-100,0,0,everyone,6217
+P73BFCB58,toys and games,200+,2,1,children,5363
+P0EF1BE4E,toys and games,50-100,1,1,everyone,4871
+P0CB5386D,automotive,20-35,0,-1,men,2076
+P63E2487B,arts & crafts,20-35,0,0,everyone,9250
+P6672A604,toys and games,20-35,2,0,everyone,5080
+P97602EDF,clothing,20-35,3,1,men,8746
+P5F6A89C1,lawn and garden,100-200,1,0,men,9193
+P6D810DBA,home goods,200+,2,1,everyone,8537
+PE4A3A23B,toys and games,100-200,1,1,everyone,9431
+P3BD8E994,grocery,5-10,1,0,teen,4972
+PC82B85BD,automotive,5-10,0,1,everyone,5152
+P3CF2E73D,clothing,10-20,0,0,men,3356
+P577D690E,sporting goods,50-100,1,-1,men,5398
+PC93429C1,office,20-35,1,1,everyone,6344
+P611E2FCD,office,10-20,1,0,everyone,5354
+P1754D1F9,home goods,10-20,2,0,everyone,8135
+PE269D4EF,automotive,5-10,0,0,women,4280
+P7F2DA0AE,arts & crafts,100-200,2,-1,everyone,6807
+PC555B63E,clothing,5-10,0,1,teen,7701
+PE75D4FFF,home goods,50-100,0,-1,children,9382
+P0385DCAB,sporting goods,0-5,0,-1,men,900
+PC33286EF,clothing,10-20,1,0,women,2255
+PBAB5948F,automotive,10-20,3,-1,teen,4552
+P72676635,sporting goods,100-200,1,1,teen,4173
+PE70A641B,office,20-35,0,1,everyone,6916
+P2D2AD449,automotive,5-10,0,-1,everyone,522
+P66B40FA6,home goods,5-10,3,0,women,5727
+P8574684C,toys and games,5-10,3,1,everyone,5158
+PAC6474C4,clothing,100-200,2,0,women,1603
+P1AC34025,home goods,100-200,2,1,women,7450
+PB7AC17D0,home goods,200+,0,-1,everyone,769
+P5840338E,lawn and garden,5-10,3,-1,everyone,2513
+PB5F4754F,office,100-200,2,1,women,7864
+P9BC64130,office,200+,3,-1,everyone,2833
+P7665B086,home goods,35-50,3,-1,everyone,5557
+P29419568,clothing,100-200,1,1,teen,9208
+P008F9CDB,home goods,5-10,0,1,everyone,3757
+PD6D61BE1,toys and games,5-10,1,-1,men,5932
+P867B54A3,arts & crafts,200+,1,0,children,378
+PFBC7F61E,toys and games,5-10,1,1,everyone,386
+P71B3AFB4,arts & crafts,20-35,0,1,everyone,2163
+P7F08AE92,sporting goods,35-50,2,1,teen,2198
+P824CEDFC,grocery,50-100,0,0,children,910
+P766FD5F9,grocery,35-50,2,1,everyone,8014
+P0F66B033,arts & crafts,100-200,0,1,children,3797
+PF4A7A42F,office,20-35,0,0,women,2851
+PEAEB811A,sporting goods,5-10,2,-1,teen,4378
+PEF796B74,arts & crafts,100-200,2,0,everyone,1499
+P18799C52,lawn and garden,50-100,2,0,everyone,3730
+PD6D7662A,sporting goods,0-5,0,-1,men,2440
+P876FBF6F,sporting goods,20-35,1,-1,men,3463
+PD6F94B22,grocery,200+,1,-1,women,2393
+PA39CC0F4,automotive,50-100,0,0,children,3783
+P862D4EC7,clothing,50-100,1,-1,men,3652
+PAEFB1A02,sporting goods,35-50,1,0,everyone,8418
+PFE478863,sporting goods,20-35,3,-1,teen,1678
+P8971B603,lawn and garden,5-10,2,0,men,6452
+PBAB9E84C,arts & crafts,35-50,0,-1,women,5021
+P2A39E8D9,automotive,0-5,0,0,everyone,5715
+PD4DCA5DC,sporting goods,50-100,-1,-1,everyone,6500
+P711770A3,arts & crafts,50-100,2,1,women,5784
+P94C378E6,toys and games,20-35,1,-1,everyone,2572
+P1158F790,sporting goods,35-50,0,1,men,6528
+P9CB4E439,grocery,0-5,2,-1,children,8657
+PD4839726,clothing,35-50,2,1,women,2046
+PFC3AF64C,arts & crafts,100-200,1,1,women,6342
+PD62603DA,automotive,0-5,1,0,men,958
+PE00A95DC,sporting goods,20-35,1,1,everyone,6275
+P8C01B29B,lawn and garden,100-200,3,1,men,3963
+P42A1BF1B,office,5-10,1,-1,women,1565
+PA58AEC9F,home goods,10-20,0,0,everyone,2540
+PB447E889,home goods,0-5,0,1,everyone,4866
+P7D80AB5F,arts & crafts,10-20,1,1,men,4663
+PF5BEDAFC,office,200+,0,-1,everyone,800
+P15DF96CB,home goods,100-200,2,1,women,5595
+P7D1D3B13,office,200+,0,1,everyone,6237
+P2ABDF442,sporting goods,0-5,2,0,children,1330
+PF29D7B4A,office,0-5,0,1,women,7281
+PFC006FC5,clothing,5-10,2,-1,men,360
+PE213E056,automotive,35-50,0,0,men,6406
+P103EFDE2,office,10-20,2,1,everyone,905
+P19D21CAE,automotive,5-10,2,-1,everyone,2209
+P61A0D16D,office,20-35,2,1,everyone,3150
+P6806C821,automotive,100-200,2,0,children,1400
+P1E7406BE,sporting goods,10-20,0,-1,everyone,3517
+PFCFCB98A,home goods,5-10,2,0,everyone,5720
+PE2E474DD,toys and games,0-5,0,0,teen,8244
+PFFF4AEAA,clothing,50-100,3,1,men,3173
+PED162098,sporting goods,200+,0,0,men,2781
+P3F62735D,home goods,0-5,0,1,everyone,7552
+PC63ACB52,clothing,50-100,1,1,men,4787
+PF6639887,grocery,20-35,2,0,everyone,6535
+P5FC42AE8,arts & crafts,10-20,2,-1,teen,349
+P39FA7BB7,automotive,50-100,2,-1,everyone,8020
+P48943758,office,5-10,1,1,everyone,2826
+PB1971598,lawn and garden,10-20,2,0,men,1141
+P4DA6CF0B,automotive,20-35,2,1,women,7243
+PE8CBDF13,home goods,200+,3,0,women,9206
+PA9E4F23E,grocery,100-200,0,1,children,4738
+P96E7C68D,home goods,35-50,0,-1,everyone,8567
+PA88809A5,arts & crafts,50-100,3,0,everyone,8157
+P7B81ADFF,sporting goods,50-100,-1,-1,men,3379
+PE8EF734C,clothing,10-20,0,1,teen,1568
+P686A8BAD,automotive,5-10,0,0,men,921
+P8356B634,automotive,200+,1,1,everyone,5015
+P9F00076E,grocery,5-10,3,1,children,9179
+P08402F58,grocery,5-10,3,0,everyone,2823
+PB14AF76B,lawn and garden,0-5,2,0,everyone,3945
+P6C5549FC,office,0-5,3,0,everyone,7639
+P0CE24F5C,home goods,200+,2,0,everyone,9537
+P3B2B5257,home goods,5-10,0,1,women,2560
+P86E5355D,clothing,50-100,1,-1,teen,1381
+PBACE823E,office,10-20,1,1,women,8131
+P8A31C033,lawn and garden,100-200,1,1,everyone,9373
+PB2BA4909,home goods,35-50,3,-1,everyone,9565
+PCF3E0B82,home goods,50-100,0,1,everyone,4063
+PE76146B0,home goods,200+,0,-1,everyone,2016
+PC6F8586E,lawn and garden,50-100,-1,1,children,8426
+P04B15AED,office,5-10,0,0,women,823
+P3001FE9F,clothing,20-35,0,-1,everyone,2251
+PDC8A8A4C,office,35-50,2,-1,teen,5548
+P24E0E900,arts & crafts,200+,1,-1,children,7477
+P3414F5B9,sporting goods,100-200,0,0,teen,4289
+PEF967E08,arts & crafts,100-200,0,-1,teen,6756
+P709EC02A,clothing,10-20,1,-1,men,3622
+P52662838,lawn and garden,100-200,1,0,everyone,9153
+P6453E2F6,grocery,100-200,2,-1,everyone,331
+P6DB8E78D,home goods,10-20,1,1,women,3238
+PCE924DA4,toys and games,100-200,0,1,teen,7053
+PA937024C,toys and games,50-100,3,0,teen,2605
+P54F48F4C,toys and games,10-20,1,1,children,6052
+P7BF891CF,clothing,0-5,3,0,everyone,7919
+P509DC94C,arts & crafts,50-100,1,1,children,7435
+P19981407,grocery,10-20,0,-1,children,287
+P450088D1,lawn and garden,5-10,1,-1,everyone,1108
+PCDEAC341,clothing,10-20,1,1,teen,6636
+PFE9CE4FA,sporting goods,35-50,0,-1,teen,2149
+PF8C8B1E3,home goods,200+,2,-1,women,1182
+P57273621,automotive,10-20,0,1,everyone,8871
+PC6A982E7,sporting goods,200+,3,0,women,5460
+P0D41DE45,lawn and garden,10-20,1,0,men,9217
+PC8EDF7EC,automotive,20-35,0,0,men,8207
+P906A7192,home goods,35-50,2,-1,children,6188
+P992630BC,lawn and garden,5-10,0,-1,everyone,1984
+P18620A24,home goods,10-20,1,0,men,2749
+P0B82BB7F,office,50-100,3,1,men,646
+PC8024DA6,clothing,0-5,2,-1,women,3303
+P290DA218,sporting goods,50-100,2,-1,men,4299
+PEECA533C,arts & crafts,100-200,2,-1,women,6110
+P3CCC8A6C,automotive,5-10,1,1,men,9083
+P483E1A72,home goods,0-5,2,-1,women,8418
+P2EB606E7,toys and games,0-5,2,0,children,685
+P69FA24CE,sporting goods,200+,2,1,everyone,4039
+PA4C5DB7F,home goods,50-100,3,0,women,9547
+P5928CC56,home goods,20-35,3,1,women,8792
+PDA469C47,lawn and garden,0-5,3,-1,everyone,1812
+P7DE3775A,office,20-35,1,1,men,7407
+P16FA4975,arts & crafts,0-5,2,1,children,7546
+PB8A412E5,sporting goods,20-35,3,0,children,3154
+P0BDEA54E,toys and games,100-200,-1,0,children,3319
+P4FCA8531,home goods,100-200,3,1,everyone,4230
+P350B4F54,office,20-35,1,1,men,7780
+P11D9923E,arts & crafts,100-200,0,-1,everyone,6169
+P2C6D5ECA,grocery,200+,2,1,everyone,6998
+PF47B9D22,sporting goods,10-20,3,0,everyone,9528
+PA6B6DAA5,arts & crafts,100-200,0,1,women,2681
+P4EC35F7C,arts & crafts,200+,-1,0,everyone,5275
+P554DF275,grocery,10-20,2,1,everyone,2734
+P89F120D3,grocery,5-10,3,0,everyone,9340
+P10FDE98B,grocery,200+,0,-1,everyone,7291
+P87D0E1E0,toys and games,50-100,0,-1,teen,8166
+P94539E9D,clothing,20-35,0,1,men,8165
+P537823DF,home goods,100-200,1,1,women,2908
+P2D9D3724,office,35-50,-1,1,men,6149
+P8F7E54A6,toys and games,5-10,-1,1,teen,7900
+P87B02288,grocery,0-5,0,-1,children,5984
+PEAB19E7B,home goods,10-20,-1,-1,women,2182
+P6B2FD92D,sporting goods,0-5,2,1,men,8122
+P87B204FC,sporting goods,35-50,-1,-1,everyone,5422
+PC24DF1E4,automotive,5-10,3,-1,women,9135
+P0967DB5F,automotive,20-35,0,0,teen,2126
+P7C8F8E6A,automotive,100-200,3,-1,men,4818
+PE756605E,lawn and garden,5-10,-1,-1,men,8770
+P6477E4E5,arts & crafts,200+,-1,-1,women,2772
+P73351F09,toys and games,10-20,2,1,everyone,9011
+P6D847C6F,automotive,0-5,1,0,everyone,9575
+P0B29D586,arts & crafts,200+,0,-1,women,1132
+PE6E1EC72,home goods,20-35,1,-1,women,4541
+PB2F75176,office,5-10,1,1,everyone,7207
+P5CBC98F3,automotive,20-35,0,1,men,8691
+PEFF0F636,clothing,20-35,0,0,women,4414
+PCBDBB8CB,clothing,50-100,1,1,teen,5152
+P0BB4504B,toys and games,35-50,0,0,teen,7887
+P1559FB10,home goods,5-10,1,0,women,1599
+P0E71C093,office,200+,0,0,everyone,987
+PB3AC5CBE,sporting goods,5-10,0,1,children,8662
+P18916662,arts & crafts,10-20,2,-1,everyone,2607
+PD2ED3C2B,sporting goods,50-100,3,1,teen,2167
+P26163608,automotive,20-35,3,1,everyone,6833
+P33CA9C62,lawn and garden,200+,2,-1,men,3489
+PF8FAF155,sporting goods,10-20,1,0,teen,878
+P2405D2FE,office,200+,2,0,men,930
+P4C16CA5B,automotive,20-35,1,0,men,1718
+P456CD352,lawn and garden,200+,0,0,men,246
+P0F550FD0,office,100-200,0,0,men,6600
+P90A2E02C,automotive,100-200,2,-1,children,4508
+PCECCA360,office,35-50,0,-1,men,4984
+P9E69BF1C,grocery,200+,2,0,children,6713
+P51F06770,arts & crafts,100-200,0,-1,women,4689
+P52A1749E,home goods,50-100,3,1,children,9391
+PFB719DA6,arts & crafts,0-5,0,1,women,6966
+P67C06992,toys and games,20-35,2,-1,everyone,7773
+P2611C5E4,grocery,35-50,2,1,children,9169
+PDD69379C,clothing,35-50,1,-1,teen,9718
+P7E2B9151,arts & crafts,100-200,1,1,everyone,7660
+PAF87DE78,home goods,5-10,-1,0,everyone,1000
+PA181C25F,clothing,100-200,0,1,teen,6036
+PA5B3A867,sporting goods,0-5,1,1,everyone,7536
+P58997AF9,automotive,5-10,0,-1,everyone,5016
+P26DC9FED,office,200+,0,0,women,8523
+P58E3D4C1,automotive,200+,1,1,everyone,7997
+P7B54E825,automotive,35-50,3,1,men,3559
+P02B40553,home goods,100-200,0,-1,everyone,3209
+P9FD2A9D6,sporting goods,0-5,0,1,men,5798
+P501BD99C,grocery,50-100,0,-1,men,651
+P85F84BBC,grocery,200+,0,0,men,1929
+P93694AFD,home goods,20-35,0,1,children,8708
+PB8D537A9,clothing,200+,1,0,everyone,7883
+P6F412FC4,automotive,200+,3,1,everyone,477
+P46EC34D5,toys and games,10-20,0,1,everyone,1691
+PB40CC134,toys and games,35-50,3,-1,children,1083
+P41520943,automotive,0-5,3,1,everyone,7862
+P19099458,arts & crafts,100-200,0,-1,women,8332
+P14399698,office,10-20,3,1,men,1781
+P534311C8,clothing,200+,0,-1,teen,9009
+PABE36557,lawn and garden,200+,3,-1,everyone,7848
+PC51986D5,arts & crafts,20-35,1,0,everyone,2804
+P1ED81878,lawn and garden,0-5,2,0,men,1631
+P27A71F0C,office,50-100,0,0,everyone,6276
+PB33FCB0C,grocery,0-5,0,0,everyone,6388
+P9D8B0F53,clothing,50-100,3,1,teen,8267
+P8B55A9AF,home goods,20-35,0,1,women,9420
+PF8A1E8EF,home goods,50-100,3,-1,women,4717
+PE0F85568,office,0-5,2,0,children,1
+P3A92507A,toys and games,20-35,2,0,teen,9178
+P25F3B394,home goods,100-200,3,0,everyone,1706
+P0F71FBD6,home goods,35-50,3,0,everyone,3794
+PC70874BB,lawn and garden,5-10,0,1,everyone,9178
+PC6904AA5,toys and games,35-50,2,0,children,1972
+PBE503FD2,toys and games,0-5,2,1,teen,1346
+P292BD1C5,home goods,50-100,0,-1,women,3535
+P48552ADC,toys and games,100-200,1,1,everyone,1718
+PCDEB642D,grocery,50-100,2,-1,everyone,1044
+PFF4E7AE2,home goods,0-5,0,0,everyone,9135
+P99A87448,office,5-10,0,1,women,7858
+P41080A4F,home goods,35-50,1,1,women,5461
+PE7A8034E,automotive,5-10,2,0,everyone,4615
+PA76E9956,arts & crafts,0-5,2,-1,women,8634
+PA1D24DEE,automotive,5-10,2,-1,everyone,9092
+PE4ECD265,automotive,200+,1,-1,everyone,9072
+PBC1EF9DD,automotive,200+,1,1,men,4177
+P2BE5F6F9,automotive,50-100,1,-1,women,2183
+P665BF475,clothing,5-10,2,-1,teen,9859
+P49333B71,toys and games,5-10,1,0,teen,4708
+P72716338,grocery,50-100,0,1,children,369
+PD92BD566,home goods,0-5,3,-1,women,192
+P9D355289,clothing,20-35,1,0,teen,9982
+PF6CEB37A,lawn and garden,0-5,2,0,men,9662
+P28008EE1,automotive,10-20,0,-1,men,2443
+PF98E7253,clothing,35-50,0,-1,women,722
+P476819FC,grocery,0-5,3,-1,men,1288
+PF8718270,sporting goods,50-100,1,0,teen,1371
+P8B7FA538,office,50-100,0,1,women,3533
+PA590EA23,lawn and garden,50-100,1,0,everyone,5003
+P1AE39E82,toys and games,5-10,-1,0,children,8338
+P3C9A4251,toys and games,5-10,2,-1,teen,8133
+PA429CF1A,office,200+,3,1,women,8247
+PF7A0E19F,sporting goods,10-20,2,1,men,8841
+PB809DA40,sporting goods,200+,1,0,teen,9400
+PBE275076,home goods,5-10,1,0,everyone,8547
+P1DCB92CA,sporting goods,50-100,1,0,men,4727
+PE2352909,automotive,10-20,1,-1,women,6160
+PFCF4BEA1,office,10-20,0,0,women,6672
+PCE4D29D4,lawn and garden,5-10,3,-1,teen,9459
+P16CCF23B,grocery,50-100,2,-1,everyone,9198
+P0CA7B339,office,200+,1,1,everyone,7723
+PA5BB1CBA,automotive,50-100,1,1,men,2048
+PF20C5DFA,lawn and garden,200+,1,1,men,8512
+PEA596799,toys and games,5-10,3,-1,teen,5351
+PF4996785,grocery,50-100,3,-1,everyone,1145
+PEFB1AAD3,office,50-100,-1,1,women,5336
+PFCBE6F74,automotive,0-5,2,0,men,6814
+P6AC6AF8D,arts & crafts,50-100,3,-1,everyone,6407
+P4583E380,automotive,200+,2,1,everyone,3181
+P92174121,lawn and garden,10-20,1,-1,everyone,8395
+P94649B1B,toys and games,50-100,1,1,children,5954
+P54F02680,arts & crafts,35-50,-1,-1,women,6181
+PEB78CD76,clothing,200+,0,1,women,9490
+PE9EEE12E,arts & crafts,50-100,1,0,women,9720
+P91C9A976,office,100-200,0,0,everyone,7242
+PEB5C7C7C,grocery,200+,-1,-1,everyone,8739
+P9A6B5E98,clothing,5-10,0,-1,men,3490
+P693B0FB1,lawn and garden,100-200,2,-1,everyone,360
+P1C035CF5,clothing,20-35,0,0,men,3699
+P57380F58,home goods,200+,3,1,women,4096
+P76F31336,office,35-50,1,0,women,4852
+PA6CBE025,sporting goods,200+,3,1,everyone,3244
+PF8C95D41,arts & crafts,200+,2,-1,children,7181
+P52E3C7E2,arts & crafts,50-100,2,-1,women,6808
+PBCF79B17,grocery,5-10,3,1,children,8036
+P4EBC5F62,home goods,20-35,1,1,women,8567
+PA630FC09,clothing,5-10,0,1,women,7537
+P22B8AA0B,toys and games,50-100,1,0,teen,7264
+P05E27571,toys and games,100-200,0,-1,children,9012
+PD04553AA,grocery,10-20,1,0,children,6330
+PE19486FA,toys and games,10-20,-1,0,everyone,7427
+PAC7002CE,grocery,20-35,0,1,children,4762
+P3A1112D8,toys and games,5-10,-1,-1,children,5746
+PAB7B4202,toys and games,5-10,2,1,teen,8456
+P79276DFC,arts & crafts,0-5,2,0,women,5159
+P647FD6BC,lawn and garden,100-200,2,1,teen,3445
+PC079E578,office,20-35,1,0,everyone,9477
+P41B7F27E,grocery,200+,3,1,everyone,8883
+PD1315AE4,arts & crafts,50-100,3,0,everyone,6977
+P14A7B204,grocery,20-35,1,1,everyone,4683
+P1F79435E,sporting goods,0-5,0,1,everyone,7328
+P016A8FF8,clothing,35-50,3,-1,teen,911
+P51B9B823,office,200+,2,0,everyone,8432
+P6A641323,clothing,20-35,2,1,everyone,3576
+P762F4AAD,clothing,35-50,0,1,everyone,4264
+PB483B511,arts & crafts,0-5,1,1,children,3576
+P671996ED,clothing,10-20,0,1,children,1964
+PE231D0C6,clothing,5-10,2,0,everyone,5377
+P7A6DBBEC,automotive,0-5,1,-1,men,4999
+P99E9D887,arts & crafts,100-200,3,-1,everyone,5633
+P8BE8AAD1,home goods,50-100,1,-1,women,9378
+P872CEC70,arts & crafts,35-50,0,1,everyone,2209
+PF93F7002,grocery,5-10,0,1,men,3667
+PF467FD3A,toys and games,10-20,1,-1,everyone,9058
+P16EEBB42,sporting goods,200+,0,0,teen,9442
+P576DDC79,toys and games,100-200,2,0,teen,293
+P84877132,automotive,100-200,1,1,children,2949
+P8BF91EF4,toys and games,50-100,2,0,children,4333
+P6BDCED94,home goods,5-10,0,1,women,9763
+PF4E0F3B1,office,35-50,2,-1,men,9782
+P6EB19237,arts & crafts,50-100,0,1,women,9816
+PE6B9746D,office,20-35,2,1,teen,7487
+PE49EF465,home goods,50-100,3,0,everyone,758
+P3BBF2284,grocery,35-50,0,0,everyone,1421
+PA49FB3F4,toys and games,50-100,2,0,teen,5172
+P986AA689,grocery,100-200,0,0,children,6092
+PCEC29BF1,sporting goods,200+,2,0,everyone,2511
+P522FB6FB,sporting goods,5-10,2,0,teen,9496
+P05025CD1,sporting goods,200+,2,1,women,8620
+P290E7B56,sporting goods,20-35,1,1,men,9820
+P1B345811,automotive,200+,1,-1,everyone,4325
+P225377E1,arts & crafts,50-100,0,1,women,2131
+P05ECB2AE,arts & crafts,5-10,0,-1,women,812
+P2BD8CD03,grocery,10-20,0,1,children,588
+P285DF27C,arts & crafts,0-5,0,0,men,9267
+P1756648E,grocery,200+,-1,0,everyone,2392
+PD92CA36B,toys and games,10-20,2,1,teen,8347
+P56323893,clothing,10-20,1,0,teen,4187
+PE636E63D,toys and games,200+,3,1,teen,1369
+PC99B94F1,office,200+,2,0,women,2099
+P9D6634DB,automotive,10-20,2,0,teen,1696
+P36865000,clothing,100-200,1,-1,everyone,9362
+PA8CF5FF4,lawn and garden,10-20,0,-1,men,5781
+P43BCE9B7,grocery,35-50,2,-1,everyone,6788
+PDEC92B61,toys and games,100-200,3,0,everyone,2123
+P11B60C05,home goods,20-35,3,-1,everyone,2939
+PCB426313,toys and games,200+,1,1,everyone,4832
+P70D51580,arts & crafts,200+,2,-1,children,4860
+P564F6E57,arts & crafts,20-35,1,0,women,8603
+P37D036FD,home goods,5-10,0,-1,women,2428
+PD93B896D,lawn and garden,35-50,2,0,men,8973
+PD0466994,home goods,10-20,1,0,women,3586
+P7C3E2E2C,toys and games,5-10,3,-1,children,3501
+PA8CBD8B7,office,20-35,3,0,everyone,9724
+PB73F0960,grocery,5-10,0,1,children,2248
+P2FEEB39E,automotive,50-100,0,0,men,5469
+P47E0202A,arts & crafts,20-35,0,0,women,8610
+P26D85ADF,office,50-100,3,-1,men,8438
+PE1B0EDC0,office,200+,2,-1,women,2799
+PAF04D4F7,grocery,0-5,0,1,everyone,3222
+PA85D5D4E,automotive,50-100,0,1,everyone,6761
+P259B7F33,arts & crafts,10-20,1,1,women,3129
+PC6E3F11A,automotive,100-200,-1,1,everyone,1062
+PE4E0F762,arts & crafts,100-200,0,-1,everyone,5757
+PD6E32B25,grocery,50-100,0,-1,everyone,5257
+P2E2261F1,office,50-100,0,1,men,1251
+P85A58DAF,home goods,10-20,3,-1,everyone,3833
+PF82DECE2,toys and games,200+,1,1,children,9808
+PF440406B,grocery,200+,0,1,children,1690
+PDDABFCD5,grocery,0-5,0,0,children,1734
+PD6F8393E,office,200+,3,-1,everyone,4244
+P07E81BD5,clothing,10-20,0,-1,children,555
+P0ABF161B,grocery,35-50,1,1,women,7116
+PE2143B80,automotive,0-5,3,-1,men,3648
+PC1FBC46B,arts & crafts,100-200,1,1,everyone,8810
+P10976CAE,automotive,20-35,3,1,men,9267
+P846E4204,grocery,200+,2,1,children,2304
+P204A9D45,office,0-5,-1,-1,men,3382
+PB5C522CD,grocery,10-20,3,1,everyone,1107
+P9B56CC5A,lawn and garden,20-35,0,0,men,8673
+PE0288FB4,grocery,5-10,2,1,everyone,5396
+P7A877DD0,arts & crafts,5-10,2,-1,children,898
+P1B2EF608,office,100-200,0,-1,everyone,9451
+P83817EC3,home goods,20-35,0,-1,women,1916
+P459934E1,office,200+,1,-1,women,3958
+PB2560D14,office,10-20,0,-1,everyone,3445
+P22EE8340,automotive,20-35,0,-1,everyone,1675
+P4B404DAD,clothing,50-100,3,-1,men,2032
+P4DB7EFE8,lawn and garden,10-20,3,1,teen,8454
+P034960A7,grocery,0-5,3,0,everyone,8987
+P774BE68E,lawn and garden,200+,2,0,everyone,2382
+PFE9E2A00,automotive,10-20,3,0,everyone,152
+P397A744E,home goods,10-20,3,1,everyone,5486
+P99287742,arts & crafts,200+,2,-1,children,670
+P0C39006E,arts & crafts,10-20,2,-1,women,967
+P7B5CEB51,sporting goods,20-35,1,1,men,7427
+P5E2CE28D,sporting goods,0-5,3,0,teen,6781
+P04F24D66,home goods,10-20,0,0,everyone,148
+PBEB88B62,sporting goods,5-10,0,1,women,6858
+P4038C6CD,clothing,10-20,1,1,everyone,562
+PF5B920D5,office,5-10,3,-1,everyone,3191
+PA2FA9737,arts & crafts,20-35,2,0,women,7799
+PAA9B54F0,arts & crafts,35-50,-1,1,women,1136
+P08C14B3D,sporting goods,0-5,0,-1,men,116
+PC7C1977F,sporting goods,5-10,1,1,teen,4997
+P3E8848E5,clothing,35-50,0,1,women,3969
+P7E13341D,grocery,5-10,3,-1,children,1272
+P651646E1,home goods,50-100,1,-1,women,8317
+PEE01C1CF,office,35-50,3,-1,women,5518
+PDF86D4D2,home goods,200+,0,-1,women,9937
+PC6B95490,toys and games,5-10,1,1,children,2605
+P36964121,toys and games,50-100,2,0,children,8773
+PEBD3A97A,clothing,5-10,2,1,women,2014
+P63B6D03B,office,5-10,1,1,men,1119
+P714F03CD,toys and games,20-35,0,-1,children,7981
+PBA112D5E,automotive,100-200,2,-1,men,1408
+P19E260DB,office,10-20,-1,-1,everyone,9373
+PF625F309,office,35-50,1,-1,everyone,2021
+P34BF45AA,clothing,10-20,2,1,teen,1386
+PCE792B66,toys and games,100-200,0,0,everyone,3711
+P9980C235,home goods,50-100,2,-1,everyone,9790
+P633137C4,grocery,0-5,2,0,everyone,5575
+P32C5EDBB,office,200+,0,1,men,1136
+P54B965AA,sporting goods,35-50,0,0,teen,2778
+PBA18AC76,arts & crafts,10-20,2,1,everyone,9149
+PD1D1FFE7,office,100-200,2,1,everyone,1007
+P74BFEFEE,home goods,50-100,2,1,women,4367
+P2378D789,sporting goods,10-20,0,-1,women,6948
+PDC3FA7D9,lawn and garden,20-35,1,-1,men,259
+P4B2426CA,clothing,50-100,1,-1,teen,6143
+PAA315D26,clothing,10-20,3,0,everyone,2799
+P2DE94400,clothing,5-10,2,0,women,2114
+PCDDC77D5,automotive,200+,1,1,everyone,936
+P72B324D9,sporting goods,100-200,0,0,teen,8108
+P8F3FDFE1,toys and games,100-200,2,0,teen,7044
+P0731BFF8,automotive,10-20,0,0,men,4434
+P9A458885,sporting goods,50-100,2,1,teen,5837
+PB2901B22,arts & crafts,100-200,0,-1,men,4586
+P86EE7E76,toys and games,200+,0,1,children,664
+P4E8A1CE2,home goods,200+,2,-1,teen,4307
+P8F0AEBC1,lawn and garden,50-100,0,0,everyone,9587
+PC054AAC8,home goods,10-20,0,1,everyone,9812
+P5533534F,automotive,10-20,3,-1,everyone,4890
+P0CE9B858,home goods,10-20,2,0,everyone,3558
+P4333D077,toys and games,200+,3,0,women,3698
+PA494FF21,sporting goods,35-50,0,0,teen,3941
+P1AF9AC5D,home goods,100-200,0,-1,women,2871
+P7C48E80F,arts & crafts,35-50,1,-1,everyone,15
+PE3EC7719,office,100-200,2,-1,men,9525
+P69BC319F,toys and games,20-35,0,-1,everyone,2957
+P8B873378,clothing,100-200,0,1,men,6275
+PFFB6DFDE,toys and games,0-5,0,1,children,2009
+P7AF7F3A2,sporting goods,200+,3,1,teen,983
+PE87B0455,toys and games,100-200,1,0,teen,3634
+PC0B3C2D0,sporting goods,100-200,1,1,women,1356
+PCC07AC48,sporting goods,0-5,2,0,teen,5690
+PED5F3298,sporting goods,35-50,1,0,everyone,6647
+PB5709810,grocery,200+,-1,1,children,609
+P0C57D3B4,office,10-20,-1,0,women,4897
+PDE407448,sporting goods,20-35,3,-1,everyone,4743
+PFD3D3935,toys and games,0-5,1,-1,everyone,8773
+P8F128F22,office,5-10,3,-1,women,495
+PDFB6BD7B,office,10-20,1,-1,men,4249
+PD8ABF23E,office,0-5,0,-1,everyone,8930
+PF19BD342,automotive,35-50,1,-1,men,3986
+PEDCA7256,sporting goods,10-20,3,1,everyone,1428
+P4E71B494,automotive,5-10,1,-1,everyone,6385
+PBF729D46,automotive,50-100,1,0,everyone,8249
+P3374C1DF,office,0-5,1,0,women,8559
+P6DB9B2E3,clothing,5-10,0,1,everyone,360
+PBD936BE1,sporting goods,35-50,3,1,everyone,7558
+P49F8B731,office,20-35,0,-1,everyone,7057
+P5A16D63D,sporting goods,5-10,1,0,men,2147
+P57CBD92D,grocery,50-100,2,-1,men,2725
+PA167237E,toys and games,10-20,2,-1,children,2879
+PA5837A51,toys and games,20-35,1,-1,teen,2743
+P90987A28,arts & crafts,100-200,2,1,women,6188
+PBF756533,lawn and garden,0-5,3,1,men,3662
+P874E5728,grocery,0-5,3,1,everyone,7050
+PFE659BB1,home goods,50-100,0,0,everyone,9946
+PB693715C,office,20-35,2,-1,women,7483
+P1039E8D4,clothing,50-100,2,1,men,5913
+P7CFD9FC3,toys and games,5-10,2,-1,teen,2682
+P58CEAC73,clothing,20-35,0,1,children,8354
+P27F64091,home goods,50-100,3,-1,everyone,4278
+PC2A8E5B5,grocery,200+,0,1,children,6379
+P1B7F1D99,arts & crafts,10-20,0,0,everyone,3567
+P01B91A2F,toys and games,10-20,1,0,children,7796
+P71F29711,automotive,200+,2,-1,men,9029
+PFA68D0AC,sporting goods,5-10,3,1,teen,3013
+PD059CBDC,grocery,20-35,3,0,children,166
+P44DBC54F,home goods,10-20,0,-1,women,6943
+P7FB57B6C,clothing,20-35,-1,1,men,2770
+PBD2906A4,automotive,5-10,1,0,men,3873
+P9B04E44A,office,20-35,2,1,women,3965
+P45628A53,lawn and garden,20-35,2,1,men,6236
+P8D143B5A,sporting goods,50-100,-1,1,teen,2066
+PF53E1CCA,office,50-100,1,1,men,7821
+P91B52BBF,clothing,35-50,3,1,everyone,520
+PFD73002C,clothing,100-200,3,1,men,4703
+PEFF6BB34,automotive,0-5,1,1,everyone,5240
+P6C6B2D7C,sporting goods,100-200,0,-1,everyone,2520
+PE04E96EF,automotive,10-20,0,0,children,578
+P37FF82EE,grocery,20-35,0,0,women,9521
+P059D526D,office,35-50,2,1,women,9852
+P4F75ABF9,clothing,20-35,0,-1,everyone,7022
+P9A979491,arts & crafts,35-50,1,0,everyone,3795
+P1EBFCB77,automotive,200+,2,1,men,3665
+P5F931DE9,grocery,50-100,1,-1,children,1486
+P7B3B87F1,toys and games,5-10,1,1,children,4341
+P001AD510,office,100-200,1,0,men,8339
+P2E54568F,office,0-5,0,1,everyone,7166
+P3CF4110F,home goods,50-100,0,-1,everyone,939
+P26049818,lawn and garden,100-200,1,0,everyone,5493
+P45AF7DCC,automotive,20-35,-1,0,men,4405
+PEBE84C47,lawn and garden,10-20,3,-1,men,7630
+P0F5EBE0B,office,10-20,1,1,women,1141
+P21F1BDBC,office,50-100,2,0,everyone,4066
+P541A84D8,automotive,50-100,2,1,men,3341
+P873B08E7,home goods,0-5,2,1,men,5471
+P1B2E796D,toys and games,20-35,0,1,children,2291
+PBC743883,toys and games,35-50,1,0,teen,2235
+P6CCA2608,grocery,20-35,1,0,everyone,4432
+PD383C0E5,clothing,20-35,1,1,women,1007
+P8021C5D4,home goods,20-35,1,-1,everyone,3079
+PDB78116C,clothing,10-20,3,-1,men,2943
+PCDD83EB8,automotive,20-35,3,1,men,4770
+P6D9C889E,automotive,35-50,2,1,teen,2669
+P1870FBCE,automotive,5-10,0,1,men,6795
+PEA19D7A9,lawn and garden,35-50,-1,-1,men,2254
+P2E1C8AA3,sporting goods,35-50,0,1,men,1663
+P9E6E64D7,clothing,5-10,1,0,teen,6690
+PEA26A7B9,grocery,10-20,3,1,children,5138
+P73E2C033,home goods,35-50,3,0,women,9565
+P042BF6A0,office,10-20,0,-1,women,2336
+P3471672B,clothing,50-100,0,0,everyone,6721
+P2D1F604F,automotive,5-10,0,-1,everyone,4308
+PB0A612FB,office,35-50,2,0,women,5957
+PA3D3773A,clothing,0-5,0,-1,everyone,5441
+P1A7E2C56,grocery,35-50,2,0,everyone,64
+P5EDC6212,home goods,20-35,3,-1,women,4224
+P1D5F0F6D,arts & crafts,200+,0,-1,women,3579
+PE573E653,toys and games,50-100,3,1,everyone,8796
+P1C1F4DD0,home goods,20-35,0,-1,women,2968
+PA393FE80,arts & crafts,50-100,1,0,children,9078
+P6A4A035A,arts & crafts,10-20,2,0,women,6535
+PD32DA843,toys and games,200+,3,1,children,9265
+P171FCC94,toys and games,0-5,0,1,children,4916
+P749B95B4,automotive,0-5,0,0,men,5784
+P41454BD5,lawn and garden,5-10,-1,-1,men,9934
+P2CF2317F,home goods,200+,0,0,everyone,5150
+P70067B00,grocery,100-200,0,0,children,8230
+P0BBC107E,clothing,5-10,2,0,women,5601
+P943134F1,arts & crafts,50-100,2,-1,everyone,7635
+P4DD125C4,automotive,0-5,2,1,teen,6257
+P21A3858A,office,20-35,1,0,men,9370
+PF293F3A3,home goods,10-20,1,-1,women,1932
+P7B3ACD47,lawn and garden,5-10,1,1,men,524
+PCBA33561,lawn and garden,10-20,-1,-1,men,3062
+PD56C8D3E,grocery,10-20,0,1,everyone,9449
+P497DE1D5,home goods,5-10,2,0,women,6622
+PC875DADE,sporting goods,10-20,3,0,teen,7443
+P42B4CD10,office,10-20,1,0,everyone,392
+PB47A0B9F,sporting goods,100-200,3,-1,men,838
+PCB184F73,toys and games,10-20,1,-1,teen,6383
+PDC2D3828,home goods,5-10,2,1,children,9629
+PE5BF8482,arts & crafts,35-50,1,0,everyone,3014
+PA6B64D36,office,100-200,0,0,women,8153
+P096EBC3A,lawn and garden,200+,1,1,everyone,228
+P6A273F97,lawn and garden,100-200,0,-1,men,2600
+P50D3486F,automotive,0-5,0,1,everyone,5558
+P9881060B,grocery,35-50,1,0,children,5092
+PD08A1496,arts & crafts,10-20,3,1,everyone,8683
+P2E5855B5,lawn and garden,200+,0,1,everyone,4604
+P581E0642,arts & crafts,200+,3,1,men,3004
+P4D228484,lawn and garden,200+,2,-1,everyone,9346
+P90E13382,arts & crafts,100-200,2,1,everyone,766
+P86489350,sporting goods,100-200,0,-1,teen,7080
+PDC9D303C,lawn and garden,50-100,2,1,men,9874
+P5B97258C,toys and games,0-5,3,1,everyone,3342
+P96EFED98,home goods,100-200,0,-1,teen,2777
+P029D3A22,arts & crafts,50-100,2,1,children,3271
+PABDCFEDE,clothing,20-35,3,0,men,3348
+PD5A71787,sporting goods,35-50,2,1,everyone,5778
+P73D20AD0,sporting goods,10-20,2,1,everyone,8794
+P83658EF1,sporting goods,20-35,1,-1,everyone,9473
+PE9D761A2,sporting goods,20-35,3,-1,teen,8866
+P827F09F1,home goods,5-10,0,-1,everyone,3718
+P87E525E9,arts & crafts,50-100,3,0,children,6155
+P2C0E39C6,lawn and garden,5-10,1,1,everyone,6528
+PE67D04E1,automotive,0-5,1,-1,children,1602
+PD35D23BA,arts & crafts,0-5,0,-1,children,1404
+P2F3FF803,office,20-35,0,0,teen,1306
+P943D0F83,office,5-10,0,-1,everyone,3564
+P530D5FFB,automotive,35-50,0,-1,men,4856
+PA7A36980,arts & crafts,100-200,-1,0,women,9778
+PB915ED26,automotive,50-100,0,1,everyone,1606
+P8D3950B9,clothing,100-200,2,-1,women,9311
+P9F926F14,home goods,5-10,2,0,women,7409
+P251D02D8,clothing,100-200,1,-1,men,5263
+PE5B10D7C,toys and games,50-100,0,-1,teen,7448
+PFE11DB73,toys and games,100-200,2,-1,children,8888
+PA336615B,toys and games,50-100,1,1,children,3138
+PA332724E,home goods,10-20,1,1,everyone,4522
+PEDD66644,grocery,50-100,1,-1,everyone,1261
+P74D81F60,automotive,5-10,0,-1,men,154
+P9FF04086,grocery,0-5,2,-1,children,9516
+PCBE55124,grocery,200+,0,0,children,6499
+P0FBD9E37,grocery,10-20,1,1,children,1156
+P10E9D56D,lawn and garden,35-50,0,1,men,9088
+PCCB4BF15,toys and games,20-35,0,-1,teen,5762
+PB6FCF61A,automotive,35-50,1,0,men,8897
+P05D0792A,arts & crafts,200+,3,-1,everyone,5310
+P5216CA4E,office,50-100,2,1,women,6684
+P1DEC30D0,automotive,5-10,0,-1,women,1145
+P35721206,home goods,35-50,3,0,women,6424
+P107D2221,grocery,100-200,2,1,children,1396
+P56E33D06,office,10-20,1,1,everyone,2886
+PF948E740,home goods,50-100,0,0,women,2914
+P42420BE3,lawn and garden,0-5,1,0,everyone,8876
+P03E2B9F0,toys and games,10-20,0,1,everyone,4149
+P1C2D3F15,grocery,20-35,0,0,everyone,6062
+P8A37D15B,office,35-50,0,-1,everyone,8803
+PAD91E7E4,grocery,35-50,1,-1,everyone,7099
+PCF79EAFD,clothing,200+,3,1,men,7726
+P9381F54E,lawn and garden,20-35,0,-1,men,603
+PC4091D01,toys and games,35-50,2,-1,children,7765
+P3EEE5C2C,office,200+,0,0,men,9685
+P07848E93,automotive,100-200,0,1,everyone,3370
+PD150A68E,arts & crafts,10-20,0,0,women,7967
+P973A0223,sporting goods,10-20,1,-1,everyone,5933
+P3745377B,office,50-100,1,0,women,801
+PC4842EF9,lawn and garden,5-10,2,0,men,488
+PC345B582,grocery,200+,1,0,children,7782
+P5DE77EFA,sporting goods,100-200,0,1,teen,4640
+P6F739A2A,toys and games,0-5,1,1,everyone,8900
+P0B35C065,automotive,100-200,0,-1,men,8278
+P20073A5E,office,200+,1,-1,everyone,1363
+P8BDBBCCF,automotive,5-10,0,0,everyone,1074
+PF036E849,clothing,200+,2,0,children,1189
+P49314F2A,clothing,10-20,2,1,everyone,4686
+P2B9569F3,clothing,10-20,0,-1,men,2066
+PCBEC1C39,automotive,50-100,0,-1,men,7060
+PE57FCC89,home goods,5-10,2,1,everyone,2209
+PBB4CDA8D,automotive,20-35,2,-1,men,6371
+P6A762B46,home goods,200+,0,1,women,4524
+P185452F1,home goods,200+,1,-1,women,7762
+P18271A27,office,5-10,1,1,children,252
+PADD904D4,clothing,35-50,2,1,men,8064
+P2728E6EC,arts & crafts,35-50,0,0,everyone,7480
+P7D2D1360,lawn and garden,0-5,0,1,men,7037
+PBA258C28,grocery,5-10,-1,0,everyone,2602
+P07A477D2,office,200+,3,0,women,8299
+P3214EC55,sporting goods,200+,0,0,men,1369
+P469C2D73,arts & crafts,20-35,1,1,women,3923
+P4CE12236,lawn and garden,200+,1,0,men,5716
+P7F49B39F,office,200+,0,0,children,2159
+P75960B3C,sporting goods,100-200,-1,0,women,2944
+P42462968,lawn and garden,35-50,1,-1,women,9603
+P12712F39,lawn and garden,35-50,3,0,everyone,9922
+P96BD20FD,toys and games,5-10,3,0,everyone,929
+P3FC21D0E,clothing,35-50,3,1,men,6700
+PA2B301C3,arts & crafts,0-5,2,1,everyone,9165
+P60DF248C,arts & crafts,200+,-1,-1,children,3440
+P0E44D2A6,grocery,5-10,0,0,children,5777
+P42E4D32C,sporting goods,10-20,1,-1,men,2510
+PE949EAC2,office,200+,0,-1,men,6137
+P4553AF99,sporting goods,100-200,0,0,men,1885
+PE646853D,office,5-10,3,0,women,1722
+P82B55B80,home goods,100-200,2,-1,everyone,9839
+PA911E723,home goods,100-200,0,0,women,3715
+PDAD62812,sporting goods,200+,1,-1,men,7460
+P5D68827A,arts & crafts,50-100,1,-1,women,4605
+P19B81077,arts & crafts,0-5,-1,1,everyone,4936
+P713B399E,office,20-35,0,0,men,8629
+P9585304C,arts & crafts,10-20,1,0,everyone,522
+P2936F260,automotive,10-20,0,1,men,7270
+P2F5397E7,clothing,10-20,2,0,teen,5713
+P7BB6211F,toys and games,5-10,2,0,teen,4623
+PAF16ECDE,lawn and garden,20-35,2,1,men,7847
+PCB1F7422,office,100-200,3,-1,women,615
+P319DD523,home goods,20-35,0,-1,women,4230
+P515FFBF6,lawn and garden,100-200,2,0,men,8932
+P16CD0617,sporting goods,10-20,0,0,everyone,8651
+P89A3B880,clothing,0-5,-1,-1,men,4248
+PC95DACAC,toys and games,50-100,0,1,children,7157
+PCC455E84,toys and games,20-35,0,-1,teen,1492
+P2159EEEF,clothing,200+,0,0,everyone,8795
+P23D6A71C,clothing,35-50,2,0,everyone,1562
+P29E6C0EB,lawn and garden,200+,3,0,men,8726
+PBBC3040E,toys and games,20-35,0,0,teen,9088
+P9BD0E0CF,arts & crafts,20-35,0,-1,women,1031
+PB994968B,grocery,20-35,2,-1,everyone,874
+PFFFA3B81,office,0-5,0,1,everyone,808
+PAC8AE523,automotive,10-20,0,-1,men,3169
+PE0133F0B,arts & crafts,50-100,3,0,children,1183
+P49C2DC3E,automotive,200+,3,-1,everyone,70
+PEC59AF69,clothing,5-10,-1,0,teen,6759
+P8E0D9089,toys and games,5-10,2,0,teen,9728
+PBDD5C67A,lawn and garden,5-10,1,-1,everyone,4306
+PEFECDC20,clothing,20-35,2,-1,everyone,490
+P12FC2CDD,clothing,50-100,1,0,women,8698
+PB4B9AB8F,automotive,100-200,2,0,men,240
+P5C98E0B1,automotive,20-35,3,0,children,1866
+P0DC91C74,sporting goods,0-5,2,0,teen,9600
+P8C68ADF1,home goods,50-100,1,1,women,2915
+P1495349D,lawn and garden,50-100,0,0,men,5619
+PBE2E9F7C,arts & crafts,0-5,0,0,women,448
+PEF3551D1,clothing,0-5,0,1,men,5029
+PE61DB4C3,sporting goods,35-50,0,1,teen,6216
+P8DA556EB,lawn and garden,0-5,-1,-1,men,3927
+P990729FF,automotive,50-100,2,-1,children,2951
+PF8EFE9D3,automotive,35-50,2,-1,men,1128
+P4F618EF4,toys and games,20-35,0,1,teen,5857
+P91B693A0,lawn and garden,35-50,0,1,everyone,6915
+P1E6E6B91,grocery,200+,1,0,children,6937
+P39F9959A,grocery,100-200,0,0,children,8890
+P9FFBE632,sporting goods,200+,0,1,men,7828
+P2E839BEF,toys and games,200+,0,-1,teen,1212
+P96D118B8,lawn and garden,20-35,0,0,everyone,6077
+P008E39E0,sporting goods,35-50,2,1,teen,2829
+P04E6686D,automotive,50-100,3,-1,children,3963
+PDB65BA3F,grocery,10-20,3,0,everyone,9422
+P12676109,clothing,200+,0,-1,everyone,4408
+P93732874,office,10-20,0,-1,women,9271
+P15DA7A98,grocery,5-10,0,0,children,3779
+PAAA42507,arts & crafts,10-20,1,1,women,4910
+PFEDAB822,lawn and garden,50-100,0,1,women,6872
+PE435C808,clothing,0-5,0,1,women,8639
+PCD913BAC,clothing,200+,1,-1,men,6819
+PD2F2A9DC,clothing,100-200,0,1,men,6283
+PB8A529FA,clothing,100-200,3,-1,everyone,8008
+P2395FD81,office,100-200,0,0,women,7348
+P6501ED3B,grocery,100-200,2,0,everyone,3443
+P3FE78366,sporting goods,20-35,1,-1,men,1389
+P228F7EE1,toys and games,100-200,1,1,everyone,5334
+P0E20B66C,lawn and garden,5-10,1,1,men,1603
+P6F159F14,office,5-10,2,-1,men,7023
+P85B88E5D,automotive,20-35,2,0,men,4319
+P8E535914,automotive,10-20,3,0,everyone,3989
+PFDF165D5,grocery,100-200,1,1,everyone,9001
+P585ED68B,toys and games,5-10,3,-1,teen,7076
+P5881E987,clothing,10-20,1,1,women,5247
+P4688E0DA,arts & crafts,20-35,3,1,children,6895
+P55DEA866,lawn and garden,50-100,0,0,men,1430
+P24022C38,arts & crafts,100-200,-1,1,everyone,7992
+PE84AB40F,lawn and garden,35-50,1,1,everyone,3547
+P0DE287B0,clothing,50-100,3,0,men,729
+PE12BCB00,automotive,10-20,3,0,everyone,3586
+PEF81B172,automotive,50-100,0,0,men,2192
+P8F5E4600,automotive,20-35,1,1,men,6049
+PCA110ED3,office,10-20,-1,1,men,9943
+P88DFFDAB,arts & crafts,35-50,-1,0,women,7591
+P6554590F,arts & crafts,50-100,0,0,children,1489
+P45DC4F1E,lawn and garden,50-100,3,1,everyone,343
+P41AA56D4,lawn and garden,10-20,0,0,everyone,5200
+P25E458F4,lawn and garden,20-35,0,-1,men,5108
+P1853078E,clothing,100-200,0,1,women,4065
+P0A47EAE3,toys and games,100-200,0,-1,everyone,4459
+P027603B8,toys and games,20-35,1,-1,men,2355
+P0E1E42E4,lawn and garden,5-10,3,-1,everyone,7390
+P0793B9F1,office,100-200,1,-1,men,8398
+P76E38A57,lawn and garden,35-50,1,0,women,828
+P8E9FCFF7,toys and games,0-5,2,1,children,6473
+P1961B9F7,clothing,200+,1,1,men,6122
+PE3E5D98D,office,5-10,2,-1,everyone,1955
+P237A98A8,home goods,10-20,3,-1,teen,5548
+PB9CBEBC9,sporting goods,0-5,0,-1,children,1998
+P5A292B07,grocery,100-200,1,-1,teen,4017
+PFD1B5286,lawn and garden,200+,1,0,men,7465
+P69800F01,lawn and garden,100-200,0,-1,everyone,1017
+PCBF5BF5D,lawn and garden,50-100,0,0,everyone,9837
+P208D7A4F,office,20-35,3,1,everyone,7918
+P0F265B93,office,200+,0,1,everyone,7391
+PB0899FA6,automotive,0-5,0,-1,everyone,354
+P4B56C6E1,sporting goods,0-5,0,-1,everyone,2878
+P6FB110D5,toys and games,200+,2,1,children,5560
+P2F961130,sporting goods,20-35,2,1,everyone,2190
+P712B0EEE,arts & crafts,200+,2,1,women,8217
+P3CF1FE4D,office,35-50,0,0,men,8702
+P1193180F,grocery,100-200,3,1,everyone,8956
+P1ECAAE18,office,35-50,-1,1,everyone,2848
+P84EE9B9D,arts & crafts,5-10,1,0,children,1879
+PCC716123,automotive,50-100,0,1,everyone,3082
+P2C6F6FE4,grocery,20-35,2,1,everyone,2030
+P1CF3E27A,toys and games,0-5,2,-1,children,4144
+P49571568,office,5-10,2,1,men,5815
+PE86FC70A,lawn and garden,35-50,2,-1,everyone,8406
+PB750019A,grocery,10-20,3,0,teen,9047
+P907B0361,clothing,0-5,3,0,children,6828
+PB3DA73F3,lawn and garden,35-50,2,1,men,9214
+P5593CF80,home goods,100-200,1,-1,women,9142
+P0CB1068C,automotive,50-100,0,-1,men,175
+P44D5ECEF,grocery,200+,2,-1,everyone,2319
+PE1E28F9D,sporting goods,35-50,1,0,teen,2750
+P53C3AB11,grocery,20-35,2,-1,children,3211
+P76D37DC0,automotive,20-35,3,0,everyone,4015
+P1DF47B61,sporting goods,20-35,2,-1,everyone,1510
+P78289462,office,35-50,1,-1,women,8477
+P13621892,clothing,0-5,0,-1,women,1880
+P4E34E9AF,arts & crafts,5-10,2,0,children,9700
+PD31EB30E,office,200+,2,-1,women,2544
+P8693957E,lawn and garden,20-35,3,0,men,9021
+PF6709CA3,grocery,10-20,1,1,children,7480
+P8DEF32F8,sporting goods,10-20,1,-1,teen,9597
+P88271365,sporting goods,10-20,-1,0,men,6069
+P6958EB01,office,35-50,2,-1,children,8137
+P31445128,lawn and garden,50-100,2,-1,men,7315
+PDA11BFBC,automotive,0-5,0,1,everyone,1537
+P75B8F777,automotive,100-200,0,-1,everyone,5
+PE25051DE,office,5-10,2,-1,men,761
+PBC5CC95E,grocery,50-100,3,-1,children,7383
+PCF898836,sporting goods,20-35,0,0,everyone,4797
+PE139FD3E,toys and games,0-5,2,0,children,6397
+P3722A391,grocery,0-5,2,-1,children,2468
+P52701EFC,clothing,0-5,0,1,women,4820
+P2234E852,grocery,200+,1,0,children,6769
+PACE61B2F,lawn and garden,5-10,1,1,men,2114
+P9E4EC4A5,sporting goods,50-100,2,0,teen,8243
+P8E96FBCF,office,5-10,1,0,teen,299
+P0BD48F84,clothing,5-10,1,0,everyone,3838
+P07029F7A,office,100-200,2,1,women,5525
+PDC3CA44A,grocery,10-20,2,1,teen,7478
+PA6DA6A66,clothing,100-200,2,0,teen,2527
+PDE87786C,arts & crafts,50-100,1,0,everyone,8133
+PDA959FC3,lawn and garden,10-20,2,-1,everyone,1059
+P6B9BE63F,home goods,20-35,1,1,everyone,3007
+P022230C8,clothing,20-35,2,-1,women,8528
+P674CA4B4,clothing,10-20,2,1,teen,4148
+P4A468EE1,home goods,0-5,3,-1,men,2124
+PC41B13B9,sporting goods,50-100,1,-1,men,5754
+P34F6AB3A,home goods,200+,0,-1,women,3587
+P229C9283,home goods,0-5,1,-1,women,6663
+P39E8FE1B,sporting goods,35-50,0,0,teen,6080
+PD96B742D,toys and games,5-10,3,0,men,6504
+PAC9884B6,sporting goods,100-200,0,-1,men,185
+P1D4ED725,toys and games,35-50,0,1,everyone,8899
+P7AF8779A,lawn and garden,35-50,3,-1,everyone,593
+P48227FCA,home goods,20-35,1,1,women,7796
+P0FD31F09,lawn and garden,20-35,2,0,men,7869
+P7F6BD043,toys and games,5-10,0,-1,children,5197
+P712B4611,toys and games,35-50,0,0,children,4252
+P15ACE9D6,home goods,100-200,0,0,everyone,2450
+P0809BEB1,clothing,50-100,0,0,everyone,5717
+P336F2B06,grocery,100-200,0,1,everyone,497
+P08A13AF0,grocery,50-100,2,0,teen,2414
+P35397501,arts & crafts,20-35,2,0,women,3837
+PE452A59F,grocery,0-5,0,1,children,8108
+P07136630,arts & crafts,200+,1,0,everyone,1048
+P6303DC5A,toys and games,200+,2,1,children,5050
+P03E65708,grocery,20-35,-1,0,children,2179
+PFE299DB4,clothing,100-200,0,-1,women,8480
+PC4983AF7,arts & crafts,50-100,3,0,children,9397
+PA5504141,sporting goods,35-50,0,0,teen,6271
+PB2DEA94F,arts & crafts,100-200,1,-1,children,9417
+PD2FB9C00,home goods,20-35,-1,-1,everyone,2692
+P3D5358F5,automotive,10-20,3,1,everyone,2639
+PC2547D01,toys and games,5-10,0,0,children,10
+P5CB4046A,automotive,5-10,3,-1,men,3024
+P99E1AF0C,office,50-100,2,0,men,6316
+P951B77E2,arts & crafts,200+,2,1,women,947
+P3A4AB984,automotive,20-35,2,1,men,2333
+P9A75468E,arts & crafts,20-35,2,0,women,4125
+P942306C7,lawn and garden,50-100,0,1,everyone,7886
+P623478F1,toys and games,5-10,2,1,teen,6600
+P1D696D7C,clothing,50-100,0,1,everyone,3826
+PCE246324,home goods,50-100,1,-1,teen,4888
+P3851524A,office,5-10,3,1,women,8082
+PB088BAFD,home goods,10-20,2,1,everyone,5327
+PA2C128AB,lawn and garden,100-200,3,1,everyone,5559
+PE8FBCB29,clothing,35-50,2,0,men,9053
+PF97F02F3,toys and games,5-10,2,1,everyone,5441
+PF5C6F6EE,arts & crafts,0-5,2,0,children,2895
+P093207A1,arts & crafts,35-50,1,1,women,8122
+PE67B5B61,toys and games,35-50,0,-1,everyone,4936
+PAD2951BC,clothing,50-100,0,1,men,182
+PD8B19285,arts & crafts,5-10,1,1,everyone,8550
+P1BE0830E,home goods,35-50,0,1,women,5838
+PD2941F55,office,5-10,3,-1,women,3927
+P4DF92DC7,sporting goods,200+,0,1,children,5434
+P63BA5129,arts & crafts,200+,2,-1,teen,3149
+P9FC4C755,clothing,5-10,2,1,men,7181
+P88C75AEF,office,20-35,3,0,men,164
+P5FFD5DBF,grocery,10-20,0,-1,teen,3411
+PAF76F57B,toys and games,5-10,2,-1,children,4279
+P369B4A5C,clothing,35-50,3,-1,children,939
+PE125AB34,toys and games,20-35,0,1,everyone,1002
+P6FA5BCE7,sporting goods,10-20,3,0,everyone,4541
+P1ED732D6,home goods,20-35,1,0,teen,1951
+PD32F180C,grocery,0-5,0,-1,teen,2341
+P6E72A539,grocery,100-200,-1,1,everyone,2858
+P260D8E0E,clothing,5-10,0,1,teen,7054
