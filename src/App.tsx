@@ -2,6 +2,8 @@ import React, { useState, useEffect } from 'react';
 import Highcharts from 'highcharts';
 import HighchartsReact from 'highcharts-react-official';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import { Filters } from './types';
+import FilterPanel from './components/FilterPanel';
 import { priceBrackets, categories, demographics, labelMap } from './constants';
 
 interface Metrics {
@@ -15,10 +17,10 @@ interface Metrics {
 export type { Metrics };
 
 const App: React.FC = () => {
-  const [filters, setFilters] = useState({
-    priceBracket: [] as string[],
-    demographic: [] as string[],
-    category: null as string | null
+  const [filters, setFilters] = useState<Filters>({
+    priceBracket: [],
+    demographic: [],
+    category: null
   });
   const [metrics, setMetrics] = useState<Metrics | null>(null);
   const [loading, setLoading] = useState(true);
@@ -57,7 +59,7 @@ const App: React.FC = () => {
     } else if (value) {
       setFilters(prev => ({
         ...prev,
-        [type]: (prev[type] as string[]).filter(x => x !== value)
+        [type]: ((prev[type] as string[]) || []).filter(x => x !== value)
       }));
     } else {
       setFilters(prev => ({ ...prev, [type]: [] }));
@@ -86,62 +88,26 @@ const App: React.FC = () => {
     <div className="container-fluid p-4 bg-light">
       <h2 className="mb-4 text-primary">Product Analytics Dashboard {loadIndicator}</h2>
       <div className="row">
-        <div className="col-lg-3 mb-4">
-          <div className="card shadow-sm h-100">
-            <section className="card-body">
-              <h4 className="h5 card-title text-secondary">Filters</h4>
-              <div className="mb-3">
-                <label htmlFor="price-bracket-filter" className="form-label fw-bold">Price Bracket</label>
-                <select id="price-bracket-filter" multiple className="form-select" value={filters.priceBracket}
-                  disabled={loading}
-                  onChange={e => setFilters({
-                    ...filters,
-                    priceBracket: Array.from(e.target.selectedOptions, o => o.value)
-                  })}>
-                  {priceBrackets.map(p => <option key={p} value={p}>{labelMap.priceBrackets[p]}</option>)}
-                </select>
-              </div>
-              
-              <div className="mb-3">
-                <label htmlFor="demographic-filter" className="form-label fw-bold">Demographic</label>
-                <select id="demographic-filter" multiple className="form-select" value={filters.demographic}
-                  disabled={loading}
-                  onChange={e => setFilters({
-                    ...filters,
-                    demographic: Array.from(e.target.selectedOptions, o => o.value)
-                  })}>
-                  {demographics.map(d => <option key={d} value={d}>{labelMap.demographics[d]}</option>)}
-                </select>
-              </div>
-              
-              <div className="mb-3">
-                <label htmlFor="category-filter" className="form-label fw-bold">Category</label>
-                <select id="category-filter" className="form-select" value={filters.category || ''}
-                  disabled={loading}
-                  onChange={e => setFilters({
-                    ...filters,
-                    category: e.target.value || null
-                  })}>
-                  <option value="">All Categories</option>
-                  {categories.map(c => <option key={c} value={c}>{labelMap.categories[c]}</option>)}
-                </select>
-              </div>
-              
-              <button className="btn btn-outline-primary w-100" onClick={() => setFilters({
-                priceBracket: [],
-                demographic: [],
-                category: null
-              })}>Clear All Filters
-              </button>
-            </section>
-          </div>
-        </div>
+        <FilterPanel
+          filters={filters}
+          setFilters={setFilters}
+          loading={loading}
+          priceBrackets={priceBrackets}
+          demographics={demographics}
+          categories={categories}
+          labelMap={{
+            ...labelMap,
+            priceBracket: "Price Bracket",
+            demographic: "Demographic",
+            category: "Category"
+          }}
+        />
         
         <div className="col-lg-9">
           <section>
             <h4 className="visually-hidden">Applied Filters</h4>
             <div className={Object.keys(filters).length > 0 && "mb-4" || ''}>
-              {filters.priceBracket.map(p => (
+              {(filters.priceBracket || []).map(p => (
                 <span key={p} className="badge bg-primary me-2 mb-2">
                   Price: {labelMap.priceBrackets[p]} 
                   <button 
@@ -150,7 +116,7 @@ const App: React.FC = () => {
                     className="btn-close btn-close-white btn-sm ms-1" />
                 </span>
               ))}
-              {filters.demographic.map(d => (
+              {(filters.demographic || []).map(d => (
                 <span key={d} className="badge bg-primary me-2 mb-2">
                   Demographic: {labelMap.demographics[d]} 
                   <button 
